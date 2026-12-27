@@ -23,6 +23,7 @@
 - Press Up to see the picture without the dock, and Up again for the control center
 - A dock and buttons of clear glass that bend the picture behind them
 - Its own control center: hold Home. The glass works over other apps too, on Android 11 or later
+- Soft, low sounds when you move and choose. Turn them down or off in **Settings > Sound**
 - Twelve pictures to pick from for your profile
 
 For popular and new titles from Stremio: hold OK on Stremio, choose **Top shelf** and pick a list.
@@ -36,7 +37,7 @@ You need [Skinny Launcher](https://github.com/hertn/skinny-launcher) 1.3 or late
 
 Inspired by the look of tvOS. It is not made by, or connected to, Apple. The app logos belong to their owners and are only there to show which app is which.
 
-`faces.py` draws the profile pictures.
+`faces.py` draws the profile pictures, `sounds.py` makes the sounds.
 
 ## Support
 
