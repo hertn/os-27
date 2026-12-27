@@ -23,14 +23,14 @@
 - Press Up to see the picture without the dock, and Up again for the control center
 - A dock and buttons of clear glass that bend the picture behind them
 - Its own control center: hold Home. The glass works over other apps too, on Android 11 or later
-- Soft, low sounds when you move and choose. Turn them down or off in **Settings > Sound**
+- Soft, low sounds when you move, choose and go back. Turn them down or off in **Settings > Sound**
 - Twelve pictures to pick from for your profile
 
 For popular and new titles from Stremio: hold OK on Stremio, choose **Top shelf** and pick a list.
 
 ## Install
 
-You need [Skinny Launcher](https://github.com/hertn/skinny-launcher) 1.3 or later.
+You need [Skinny Launcher](https://github.com/hertn/skinny-launcher) 1.4 or later.
 
 1. Download the skin from the [skin library](https://hertn.github.io/skinny-launcher-skins/).
 2. On the TV open **Settings > Add skins and videos**, open the address it shows, and drop the zip there.
